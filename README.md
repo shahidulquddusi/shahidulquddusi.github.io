@@ -7,6 +7,7 @@ __Data (RDBMS) Skills:__ MS Power BI, DAX, SQL, M, SSIS, SSAS-Tabular and Tablea
 🛜 ___Profile Links: <a href="https://www.linkedin.com/in/shahidulquddusi" target="_blank">LinkedIn</a>___ _(Contact)____, <a href="https://www.hackerrank.com/profile/shahidulquddusi" target="_blank">HackerRank</a>___
 
 📢 ___Links of The Projects:___ 
+<br>▪ _<a href="https://app.powerbi.com/view?r=eyJrIjoiNzQ2Y2RlYmQtZjZjYi00MmRjLTllNDAtNzQ5Yzc2YTk2MTU5IiwidCI6IjJmZjJhZDJiLTcwYmMtNDMwOS1hZGJiLWJlNmVlMjE0ZmNmNyIsImMiOjEwfQ%3D%3D" target="_blank">Capex Evaluation | Microsoft Dataviz World Champs 2027 | Round 1</a>_
 <br>▪ _<a href="https://app.powerbi.com/view?r=eyJrIjoiM2I3ZjE4NWYtMmRlYy00OTMzLTkxZTItMWI2NTk1NGYwMjRmIiwidCI6IjJmZjJhZDJiLTcwYmMtNDMwOS1hZGJiLWJlNmVlMjE0ZmNmNyIsImMiOjEwfQ%3D%3D" target="_blank">Power BI Contoso (Cardinalities > 3.40M and > 12.62M)</a>_
 <br>▪ _<a href="https://app.powerbi.com/view?r=eyJrIjoiYzcwYzRmMGYtZjQwMy00MmYwLThmMjItNGM0ZjliOWJmYjY1IiwidCI6IjJmZjJhZDJiLTcwYmMtNDMwOS1hZGJiLWJlNmVlMjE0ZmNmNyIsImMiOjEwfQ%3D%3D" target="_blank">Adventure Works PL Investigation</a>_
 <br>▪ _<a href="https://github.com/shahidulquddusi/Java-Projects" target="_blank">Java (Spring, Hibernate, Spring Boot) Projects on GitHub</a>_
