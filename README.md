@@ -9,8 +9,7 @@ __Data (RDBMS) Skills:__ MS Power BI, DAX, SQL, M, SSIS, SSAS-Tabular and Tablea
 📢 ___Links of The Projects:___ 
 <br>▪ _<a href="https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/capex-evaluation-dcf-and-npv-modeling/5467131" target="_blank">Capex Evaluation, DCF and NPV Modeling | MS Dataviz WC 2027 | Round 1</a>_
 <br>▪ _<a href="https://community.fabric.microsoft.com/discussions/pbi_contestsgallery/planets-planets-everywhere%E2%80%94not-a-single-one-to-live-on/5468798" target="_blank">Second Earth Selection | Microsoft Dataviz World Champs 2027 | Round 2</a>_
-<br>▪ [Disabled E5 Dev ID] _<a href="https://app.powerbi.com/view?r=eyJrIjoiM2I3ZjE4NWYtMmRlYy00OTMzLTkxZTItMWI2NTk1NGYwMjRmIiwidCI6IjJmZjJhZDJiLTcwYmMtNDMwOS1hZGJiLWJlNmVlMjE0ZmNmNyIsImMiOjEwfQ%3D%3D" target="_blank">Power BI Contoso (Cardinalities > 3.40M and > 12.62M)</a>_
-<br>▪ [Disabled E5 Dev ID] _<a href="https://app.powerbi.com/view?r=eyJrIjoiYzcwYzRmMGYtZjQwMy00MmYwLThmMjItNGM0ZjliOWJmYjY1IiwidCI6IjJmZjJhZDJiLTcwYmMtNDMwOS1hZGJiLWJlNmVlMjE0ZmNmNyIsImMiOjEwfQ%3D%3D" target="_blank">Adventure Works PL Investigation</a>_
+<br>▪ _<a href="https://app.powerbi.com/view?r=eyJrIjoiNDcwYjE4ZTYtZmIzYS00NTViLTk4MjMtZjAyNzZlNjg2YzExIiwidCI6IjJmZjJhZDJiLTcwYmMtNDMwOS1hZGJiLWJlNmVlMjE0ZmNmNyIsImMiOjEwfQ%3D%3D" target="_blank">Contoso - Power BI | Combined 30M+ cardinality | 70% optimized</a>_
 <br>▪ _<a href="https://github.com/shahidulquddusi/Java-Projects" target="_blank">Java (Spring, Hibernate, Spring Boot) Projects on GitHub</a>_
 
 ---
